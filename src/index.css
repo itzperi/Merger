@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 225 71% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 225 50% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 225 60% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 192 100% 50%;
+    --primary-foreground: 0 0% 98%;
+    
+    --primary-glow: 192 100% 70%;
+    --secondary-glow: 270 80% 70%;
+
+    --secondary: 270 70% 60%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 225 40% 20%;
+    --muted-foreground: 220 20% 65%;
+
+    --accent: 192 100% 50%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 225 30% 18%;
+    --input: 225 30% 18%;
+    --ring: 192 100% 50%;
+
+    --radius: 1rem;
+
+    --gradient-primary: linear-gradient(135deg, hsl(192 100% 50%), hsl(270 70% 60%));
+    --gradient-card: linear-gradient(135deg, hsl(225 50% 12% / 0.6), hsl(225 50% 15% / 0.4));
+    --gradient-glow: linear-gradient(135deg, hsl(192 100% 50% / 0.2), hsl(270 70% 60% / 0.2));
+    
+    --shadow-glow: 0 0 40px hsl(192 100% 50% / 0.3);
+    --shadow-glow-purple: 0 0 40px hsl(270 70% 60% / 0.3);
+    --shadow-elegant: 0 10px 30px -10px hsl(192 100% 50% / 0.3);
+    
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

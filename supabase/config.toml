@@ -1,0 +1,4 @@
+project_id = "pbgzrnrvbnfhjhqgodbl"
+
+[functions.render-video]
+verify_jwt = false
